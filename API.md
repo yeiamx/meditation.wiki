@@ -9,10 +9,13 @@
 更新用户信息
 ## 格式
 urlStarter/updateUser
-## 传递参数`{
+## 参数
+传递
+`{
 username:"xxx",
 password:"xxx"}`  
-返回参数`{
+返回
+`{
 status:"true"/"false"}`
 
 # getUser
