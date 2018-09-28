@@ -9,8 +9,8 @@
 修改时格式为：数据库逻辑上具体做出的修改、上面实际改动已经完成的步骤、最后修改时的日期
 
 # notification
-
-`create table notification(
+`
+create table notification(
     id varchar(30) primary key,
     title varchar(30),
     content varchar(30),
@@ -20,8 +20,8 @@
 123456 2018/9/21
 
 # user
-
-`create table user(
+`
+create table user(
 	user_id varchar(40) primary key,
 	user_name varchar(40),
 	password varchar(20)
