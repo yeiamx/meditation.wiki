@@ -5,8 +5,10 @@
 # homeNotification
 
 # updateUser
-## 更新用户信息
-## urlStarter/updateUser
+## 功能
+更新用户信息
+## 格式
+urlStarter/updateUser
 ## 传递参数`{
 username:"xxx",
 password:"xxx"}`  
