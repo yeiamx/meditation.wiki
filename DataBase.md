@@ -9,19 +9,21 @@
 修改时格式为：数据库逻辑上具体做出的修改、上面实际改动已经完成的步骤、最后修改时的日期
 
 # notification
-`create table notification(</br>
-    id varchar(30) primary key,</br>
-    title varchar(30),</br>
-    content varchar(30),</br>
-    img_url varchar(80)</br>
+`create table notification(
+
+    id varchar(30) primary key,
+    title varchar(30),
+    content varchar(30),
+    img_url varchar(80)
 );`
 ## Finished
 123456 2018/9/21
 
 # user
-`create table user(</br>
-	user_id varchar(40) primary key,</br>
-	user_name varchar(40),</br>
-	password varchar(20)</br>
+`create table user(
+
+	user_id varchar(40) primary key,
+	user_name varchar(40),
+	password varchar(20)
 );`
 ## Finished
