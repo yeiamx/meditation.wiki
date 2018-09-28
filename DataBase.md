@@ -7,3 +7,21 @@
 5. 服务器端数据库的改动（此步基本由yihan完成）
 6. 服务器端hibernate配置文件的改动（此步基本由yihan完成）
 修改时格式为：数据库逻辑上具体做出的修改、上面实际改动已经完成的步骤、修改的日期
+
+# notification
+`create table notification(
+    id varchar(30) primary key,  
+    title varchar(30),  
+    content varchar(30),  
+	img_url varchar(80)  
+);`
+## Finished
+123456
+
+# user
+`create table user(
+	user_id varchar(40) primary key,  
+	user_name varchar(40),  
+	password varchar(20)  
+);`
+## Finished
