@@ -10,6 +10,7 @@
 
 # notification
 `  
+
 create table notification(
     id varchar(30) primary key,
     title varchar(30),
@@ -21,6 +22,7 @@ create table notification(
 
 # user
 `  
+
 create table user(
 	user_id varchar(40) primary key,
 	user_name varchar(40),
