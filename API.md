@@ -4,18 +4,24 @@
 3. 传递参数以及返回参数（结合API功能介绍）
 # homeNotification
 
-# updateUser
+# updateUserInfo
 ## 功能
 更新用户信息
 ## 格式
-urlStarter/updateUser
+urlStarter/updateUserInfo
 ## 参数
 传递
-`{
-username:"xxx",
-password:"xxx"}`  
+`{userId:"xxx", userName:"xxx", password:"xxx"}`  
 返回
-`{
-status:"true"/"false"}`
+`{status:"true"/"false"}`
 
-# getUser
+# getUserInfo
+## 功能
+根据用户id获得用户信息
+## 格式
+urlStarter/getUserInfo
+## 参数
+传递
+`{userId:"xxx"}`  
+返回
+`{userId:"xxx", userName:"xxx", password:"xxx"}` 
