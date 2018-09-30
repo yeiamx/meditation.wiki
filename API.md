@@ -25,3 +25,14 @@ urlStarter/getUserInfo
 `{userId:"xxx"}`  
 返回
 `{userId:"xxx", userName:"xxx", password:"xxx"}` 
+
+# login
+## 功能
+根据username 以及password判断能否登录成功
+## 格式
+urlStarter/login
+## 参数
+传递
+`{userName:"xxx", password:"xxx"}`  
+返回
+`{status:"true/false"}` 
