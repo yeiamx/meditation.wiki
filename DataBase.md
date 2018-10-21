@@ -25,7 +25,7 @@ create table notification(
 alter table notification add res_url varchar(80);
 ```
 ## Finished
-15
+1235
 
 # user
 ```
