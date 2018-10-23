@@ -26,6 +26,12 @@ alter table notification add res_url varchar(80);
 ```
 ## Finished
 1235
+## 添加time字段
+```
+alter table notification add time varchar(30);
+```
+## Finished
+1235
 
 # user
 ```
