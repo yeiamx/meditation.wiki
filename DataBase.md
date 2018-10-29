@@ -43,3 +43,11 @@ create table user(
 ```
 ## Finished
 123456
+
+## 添加imgUrl favorite字段
+```
+alter table user add img_url varchar(80);
+alter table user add favorite varchar(80);
+```
+## Finished
+1235
